@@ -34,3 +34,6 @@ CRT 使用 `.crt-terminal/.crt-optics/.crt-vsync`，不引入 WebGL 或额外逐
 - 调整色彩、响应式和控件状态：`src/style.css` 与 `doc/visual.md`。
 - 调整文案/语言：`src/i18n.js`。
 - 平台接入位于 `src/identity.js`、`src/leaderboard.js` 与 `src/shared/runtime/`；排行榜 session_id 为永久 UUID `f34fed71-e98e-4a8c-9060-013c245ae051`。
+## 2026-08-01 结果显示层
+
+结果层改为四行 Grid：频道标题、弹性摄像画面、紧凑遥测、操作。媒体通过 `object-fit: cover` 在两种手机比例内占满可用空间。CRT 光学层使用多重 CSS 背景与内阴影，`pointer-events: none`，不影响截击判定和输入。

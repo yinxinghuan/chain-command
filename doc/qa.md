@@ -48,3 +48,9 @@
 - zh/en × 390×844/320×568 READY 与三档结果截图位于 `_qa/ui/crt-chain-*`；无页面溢出、媒体 200、console/pageerror=0。窄屏结果宽度已限制在玻璃有效区，未被厚边框裁切。
 - reduced-motion 直接锁定静态图，CRT 同步动画为 none。触控 Canvas 与按钮均在机框内，光学层 pointer-transparent。
 - `src/engine.js` SHA-256 仍为 `81a87e23d08fdb3854d2bccfcf069c1ebaf9c60ffcf2d2980972447af83cdfd1`；8/8 引擎与输入测试继续通过。
+## 2026-08-01 CRT / 大图结算复验
+
+- 390×844 与 320×568：READY、DEFENDED、DAMAGED、COLLAPSED，zh/en 完成截图复验。
+- 游玩首帧能直接看到扫描线、荧光栅格、玻璃边缘暗角；结算照片成为最大视觉区域。
+- 旧 190px 窄屏照片上限已移除，遥测压为单行，按钮保持至少 44px。
+- 8 项测试与生产构建通过；反馈层未改变确定性玩法核心。
