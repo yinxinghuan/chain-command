@@ -35,6 +35,7 @@ CRT 使用 `.crt-terminal/.crt-optics/.crt-vsync`，不引入 WebGL 或额外逐
 - 调整色彩、响应式和控件状态：`src/style.css` 与 `doc/visual.md`。
 - 调整文案/语言：`src/i18n.js`。
 - 平台接入位于 `src/identity.js`、`src/leaderboard.js` 与 `src/shared/runtime/`；排行榜 session_id 为永久 UUID `f34fed71-e98e-4a8c-9060-013c245ae051`。
+- 用户/资料判断在动作发生时通过 `isInAigramNow()` 实时读取 `window.Aigram.isInAigram`；页面加载不为外部访客预取资料或榜单，主动打开榜单与结算上传不预判登录状态。
 - 正式前端由同一 `dist/` 双部署到 UUID 自托管主站与 GitHub Pages；`worker/index.js` 只报告健康状态。
 ## 2026-08-01 结果显示层
 
