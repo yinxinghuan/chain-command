@@ -5,7 +5,7 @@ export class AudioBus {
     this.ctx = null;
     this.master = null;
     this.compressor = null;
-    this.muted = localStorage.getItem(MUTED_KEY) === '1';
+    this.muted = alteruLocalStorage.getItem(MUTED_KEY) === '1';
     this.voices = [];
     this.lastAt = new Map();
     this.maxVoices = 10;
@@ -36,7 +36,7 @@ export class AudioBus {
 
   setMuted(value) {
     this.muted = value;
-    localStorage.setItem(MUTED_KEY, value ? '1' : '0');
+    alteruLocalStorage.setItem(MUTED_KEY, value ? '1' : '0');
     if (this.master && this.ctx) {
       this.master.gain.cancelScheduledValues(this.ctx.currentTime);
       this.master.gain.setTargetAtTime(value ? 0 : .56, this.ctx.currentTime, .008);
